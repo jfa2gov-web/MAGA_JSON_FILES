@@ -12,6 +12,13 @@
   "country": "Argentina",
   "joiningDate": "Marzo 2024",
   "totalViews": 125400,
+  "isGroup": true, 
+  "members": [
+    { "username": "alice_dev", "isAdmin": true },
+    { "username": "bob_designer", "isAdmin": false },
+    { "username": "charlie_tester", "isAdmin": false },
+    { "username": "diana_manager", "isAdmin": false }
+  ],
   "posts": [
     {
       "id": "post_101",
