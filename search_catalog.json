@@ -1,0 +1,54 @@
+{
+  "trends": [
+    "Neon Cyberpunk 2026",
+    "Analog Photography",
+    "Indie Game Dev"
+  ],
+  "suggested": [
+    "Minimalist UI Systems",
+    "Synthwave Albums",
+    "Streetwear Editorial"
+  ],
+  "items": [
+    {
+      "id": "vid_01",
+      "type": "VIDEO",
+      "title": "Neon Cyberpunk 2026 — Teaser",
+      "subtitle": "Magazine Video • 03:42",
+      "imageUrl": "https://picsum.photos/seed/cyber2026/600/400",
+      "durationLabel": "03:42"
+    },
+    {
+      "id": "usr_01",
+      "type": "USER",
+      "title": "Camila Editorial",
+      "subtitle": "@camila.mag • Fotógrafa",
+      "imageUrl": "https://picsum.photos/seed/usercamila/300/300",
+      "durationLabel": null
+    },
+    {
+      "id": "img_01",
+      "type": "IMAGE",
+      "title": "Analog Photography #12",
+      "subtitle": "35mm Film Roll",
+      "imageUrl": "https://picsum.photos/seed/analog12/600/800",
+      "durationLabel": null
+    },
+    {
+      "id": "pst_01",
+      "type": "POST",
+      "title": "Minimalist UI Systems en revistas digitales",
+      "subtitle": "Artículo • Lectura 5 min",
+      "imageUrl": "https://picsum.photos/seed/postui/600/600",
+      "durationLabel": null
+    },
+    {
+      "id": "img_02",
+      "type": "IMAGE",
+      "title": "Streetwear Editorial Nocturna",
+      "subtitle": "Lookbook",
+      "imageUrl": "https://picsum.photos/seed/streetnight/600/800",
+      "durationLabel": null
+    }
+  ]
+}
