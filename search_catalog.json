@@ -44,24 +44,6 @@
       "durationLabel": null
     },
     {
-      "id": "vid_02",
-      "type": "VIDEO",
-      "title": "Neon Cyberpunk 2026 ",
-      "subtitle": "Magazine Video",
-      "imageUrl": "https://raw.githubusercontent.com/jfa2gov-web/VIDS/main/Videos/0012.webp",
-      "videoUrl": "https://raw.githubusercontent.com/jfa2gov-web/VIDS/main/Videos/0012.mp4",
-      "durationLabel": "03:42"
-    },
-    {
-      "id": "vid_03",
-      "type": "VIDEO",
-      "title": "Neon Cyberpunk 2026",
-      "subtitle": "Magazine Video",
-      "imageUrl": "https://raw.githubusercontent.com/jfa2gov-web/VIDS/main/Videos/0021.webp",
-      "videoUrl": "https://raw.githubusercontent.com/jfa2gov-web/VIDS/main/Videos/0021.mp4",
-      "durationLabel": "03:42"
-    },
-    {
       "id": "img_02",
       "type": "IMAGE",
       "title": "Streetwear Editorial Nocturna",
